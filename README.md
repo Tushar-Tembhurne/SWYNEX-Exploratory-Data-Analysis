@@ -14,7 +14,6 @@ This project performs data cleaning (Task 1) and exploratory data analysis (Task
 * **Total Records:** 12,575 rows × 11 columns
 * **Total Revenue:** 1,617,605.0
 * **Average Order Value (Mean):** 128.64
-* **Median Order Value:** 108.50 (Range: 5.0 – 410.0)
 * **Average Quantity per Order:** 5.56 units
 * **Note on 2025 Data:** The dataset includes partial records for 2025 (213 transactions), which is accounted for when comparing annual totals.
 
